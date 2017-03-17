@@ -37,7 +37,7 @@ This specifically includes:
 * A **detailed design** document will be developed prior to the build commencing
 * a Focus on **test automation**
 * **Continuous Integration (CI)** - All plugin code commits will trigger CI to build and test the plugin
-* Focus on initially delivering a Minimum Viable Product  
+* Focus on initially delivering a **Minimum Viable Product**
 
 ## Expected Benefits ##
 
