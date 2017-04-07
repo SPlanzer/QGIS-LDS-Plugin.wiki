@@ -49,53 +49,31 @@ Data can be downloaded directly from the LDS and stored locally on the users dis
 The [QGIS Meta Search Catalogue Client plugin](https://docs.qgis.org/2.6/en/docs/user_manual/plugins/plugins_metasearch.html) allows a user to add a data providers CSW catalogue and search the providers datasets. This plugin should also allow a user to import OGC datasets however this does not currently appear to be working with LDS datasets.
 
 ### Future Operating Model ###
-The proposed QGIS tool would make use of the OGC service but 
+The proposed QGIS tool would make use of the OGC service in a manner that does not require knowledge of these. It is very much focused on simplicity that does not require the user to understand the data exchange.
 
-
-#### Backup and Disaster Recovery ####
-
-#### Supporting Future Development ####
-
+It will act as a one stop shop for LDS data for QGIS users and allow the user to bring the data into the QGIS environment with one click
 
 ## Risk ##
 
-### Data Loss Risk ###
-
-#### Risk Mitigation ####
-
-### Extended Downtime Risk ###
-
-#### Risk Mitigation ####
-
-
-### Target Application Parameterisation Risks ###
-
-#### Risk Mitigation ####
-
-### Interference Configuration Risk ###
-
-#### Risk Mitigation ####
-
-### Orchestration Risk ###
-
-#### Risk Mitigation ####
-
-
 ### Reputation Risks ###
-
+The project is to be released internally to LINZ staff. With this project having benefits to the wider public providing a quality product is produced it will ideally be released into the wild 
 
 #### Risk Mitigation ####
-
+The product will have to go under scrutiny by senior develops to ensure it is suitable for public release.  
 
 ### Compatibility Risks ###
-
+QGIS 3-lts is schedule to be released 29/06/2018. THe plugin is proposed to be developed for the QGIS2 API. This plugin would therefore not work with anyone running QGIS3
 
 #### Risk Mitigation ####
- 
- 
+This risk is being tolerated with all current LINZ plugin dev. There will need to be a piece of work to migrate all QGIS plugin.  
 
-## Security ##
+There are potentially steps that can be taken to help make the upgrade to QGIS 3 simple as possible in the future. Advice will need to be sought for this 
 
+### Project Completion Risks ###
+With this project having 0.1 FTE the progress will be slow. This means that the project will span many other core LINZ projects and have the potential to be prioritised 
+
+#### Risk Mitigation ####
+Support from management to devote 0.1 FTE has already the granted. Time has been blocked out in the the calendar each week equalling 0.1 FTE
 
 ## Roles and Responsibilities ##
 | Role                           |                                 |
