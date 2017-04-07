@@ -44,6 +44,7 @@ This specifically includes:
 * Plugin to allow for increased simplicity importing LDS data into QGIS.
 * Gain knowledge of building and testing QGIS Plugins in CI environment
 * Develop testing skills
+* A base to allow further development and coupling of QGIS / LDS
 
 ## Timeframe ##
 The Project has been allocated half a day a week as a learning opportunity that will also produce outcomes useful to Data Service’s business strategy. As this will only see 0.1 FTE it is expected the delivery of a minimum viable product will take to 6-8 months. 
